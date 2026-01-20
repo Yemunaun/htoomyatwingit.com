@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:padding="16dp">
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:orientation="vertical">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:padding="8dp"
+             android:textColor="#FF0000"
+             android:id="@+id/status"
+             android:text="Status: Idle" />
+
+        <Button
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:id="@+id/btnServer"
+             android:text="Step 1: Start Server (Phone A)" />
+
+        <Button
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:id="@+id/btnConnect"
+             android:text="Step 2: Connect to Server (Phone B)" />
+
+        <EditText
+             android:layout_height="200dp"
+             android:layout_width="match_parent"
+             android:gravity="top"
+             android:editable="false"
+             android:background="#E0E0E0"
+             android:hint="Received Messages will appear here"
+             android:layout_marginTop="16dp"
+             android:id="@+id/receivedText" />
+
+        <EditText
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:hint="Type something here"
+             android:layout_marginTop="16dp"
+             android:id="@+id/inputText" />
+
+        <Button
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:id="@+id/btnSend"
+             android:text="Send Message" />
+
+    </LinearLayout>
+
+</ScrollView>
